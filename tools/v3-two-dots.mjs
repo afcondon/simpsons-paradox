@@ -1,7 +1,7 @@
 // Ad hoc: in the original's page, with its own d3 3.2.7: dots tied to one fixed focus, the original's
 // settings, ticked by hand at a held alpha. How far from the focus do they come to rest?
 import { pathToFileURL } from 'node:url';
-const films = '/Users/afc/work/afc-work/hylograph-films/a-join-is-a-fold/node_modules';
+const films = new URL('../../../hylograph-films/a-join-is-a-fold/node_modules', import.meta.url).pathname;
 const { default: puppeteer } = await import(pathToFileURL(`${films}/puppeteer-core/lib/esm/puppeteer/puppeteer-core.js`));
 const browser = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
 try {

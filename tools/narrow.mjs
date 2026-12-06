@@ -1,7 +1,7 @@
 // Ad hoc: at window widths other than the 1280 of the check, are the blocks of the two pages still in
 // the same places? (The pages from `make serve`.)   node tools/narrow.mjs 1000 800 600
 import { pathToFileURL } from 'node:url';
-const films = '/Users/afc/work/afc-work/hylograph-films/a-join-is-a-fold/node_modules';
+const films = new URL('../../../hylograph-films/a-join-is-a-fold/node_modules', import.meta.url).pathname;
 const { default: puppeteer } = await import(pathToFileURL(`${films}/puppeteer-core/lib/esm/puppeteer/puppeteer-core.js`));
 const browser = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
 const read = () => [...document.querySelectorAll('.title h1, .title p, .container h4, .row p, .row li, .row blockquote, .row svg, .row td, .combine-button, .ui-slider')].map((element) => { const b = element.getBoundingClientRect(); return [element.tagName.toLowerCase() + ' ' + (element.textContent || '').trim().slice(0, 20), b.left + scrollX, b.top + scrollY, b.width, b.height]; });

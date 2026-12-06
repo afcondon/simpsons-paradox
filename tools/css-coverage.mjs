@@ -2,7 +2,7 @@
 // loaded, the force view has combined, and the hoverable things have been hovered.
 //   node tools/css-coverage.mjs <url> > used.css
 import { pathToFileURL } from 'node:url';
-const films = '/Users/afc/work/afc-work/hylograph-films/a-join-is-a-fold/node_modules';
+const films = new URL('../../../hylograph-films/a-join-is-a-fold/node_modules', import.meta.url).pathname;
 const { default: puppeteer } = await import(pathToFileURL(`${films}/puppeteer-core/lib/esm/puppeteer/puppeteer-core.js`));
 const browser = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
 try {

@@ -1,4 +1,4 @@
-# Simpson's Paradox, recreated. See REPORT.md.
+# Simpson's Paradox, recreated. See README.md.
 #
 #   make build       compile (the compiler is the check)
 #   make page        compile and bundle public/bundle.js

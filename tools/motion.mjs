@@ -5,7 +5,7 @@
 // dots are spread about their own mean (root mean square, px), how far a dot moved since the frame
 // before on average (px: the jostle), and the furthest any dot is from the mean of its cell.
 import { pathToFileURL } from 'node:url';
-const films = '/Users/afc/work/afc-work/hylograph-films/a-join-is-a-fold/node_modules';
+const films = new URL('../../../hylograph-films/a-join-is-a-fold/node_modules', import.meta.url).pathname;
 const { default: puppeteer } = await import(pathToFileURL(`${films}/puppeteer-core/lib/esm/puppeteer/puppeteer-core.js`));
 const ports = { original: Number(process.argv[2] || 4201), recreation: Number(process.argv[3] || 4203) };
 const sampler = () => {
