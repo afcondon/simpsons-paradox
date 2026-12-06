@@ -1,0 +1,475 @@
+/* Simpson's Paradox: the one stylesheet.
+ *
+ * The original's look came from three stylesheets loaded in this order: a
+ * grid-and-type framework, a flat colour theme on top of it, and the
+ * project's own simp-style.css. This file holds only the rules of those
+ * three that the page actually uses (found with Chrome's CSS coverage over
+ * the running original; see tools/css-coverage.mjs), merged in cascade
+ * order, with the values they resolve to. The last section is the
+ * original's own stylesheet, kept as it was written.
+ */
+
+/* ---- Base ------------------------------------------------------------ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: sans-serif;
+  font-size: 62.5%;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+body {
+  margin: 0;
+  color: #34495e;
+  background-color: #fff;
+  font-family: "Lato", sans-serif;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+a {
+  color: #16a085;
+  text-decoration: underline;
+  transition: 0.25s;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+a:hover,
+a:focus {
+  color: #1abc9c;
+  text-decoration: none;
+}
+
+a:focus {
+  outline: thin dotted #333;
+  outline: 5px auto -webkit-focus-ring-color;
+  outline-offset: -2px;
+}
+
+a:active,
+a:hover {
+  outline: 0;
+}
+
+b,
+strong {
+  font-weight: bold;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+small {
+  font-size: 85%;
+}
+
+ul,
+ol {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+svg:not(:root) {
+  overflow: hidden;
+}
+
+/* ---- Headings -------------------------------------------------------- */
+
+h1,
+h3,
+h4 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.1;
+}
+
+h1 {
+  margin: 20px 0 10px;
+  font-size: 60px;
+  font-weight: 900;
+  text-align: center;
+}
+
+h3 {
+  margin-top: 2px;
+  margin-bottom: 4px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+h4 {
+  margin-top: 4px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.lead {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 21px;
+  font-weight: 200;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* ---- Quotations ------------------------------------------------------ */
+
+blockquote {
+  padding: 10px 20px;
+  margin: 0 0 20px;
+  border-left: 5px solid #eee;
+  font-size: 15px;
+}
+
+blockquote p {
+  font-size: 17.5px;
+  font-weight: 300;
+  line-height: 1.25;
+}
+
+blockquote small {
+  display: block;
+  line-height: 1.428571429;
+  color: #999;
+}
+
+blockquote small::before {
+  content: "\2014 \00A0";
+}
+
+/* ---- The grid: a fixed 1170px page of twelve columns ------------------- */
+
+.container {
+  max-width: 1170px;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 15px;
+}
+
+.container::before,
+.container::after,
+.row::before,
+.row::after {
+  display: table;
+  content: " ";
+}
+
+.container::after,
+.row::after {
+  clear: both;
+}
+
+.row {
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.col-lg-2,
+.col-lg-4,
+.col-lg-6,
+.col-lg-8 {
+  position: relative;
+  float: left;
+  min-height: 1px;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.col-lg-2 {
+  width: 16.666666666666664%;
+}
+
+.col-lg-4 {
+  width: 33.33333333333333%;
+}
+
+.col-lg-6 {
+  width: 50%;
+}
+
+.col-lg-8 {
+  width: 66.66666666666666%;
+}
+
+/* ---- The table ------------------------------------------------------- */
+
+table {
+  max-width: 100%;
+  background-color: transparent;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+th {
+  text-align: left;
+}
+
+.table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.table thead > tr > th,
+.table tbody > tr > td {
+  padding: 8px;
+  line-height: 1.428571429;
+  vertical-align: top;
+  border-top: 1px solid #ddd;
+}
+
+.table thead > tr > th {
+  vertical-align: bottom;
+}
+
+.table thead:first-child tr:first-child th {
+  border-top: 0;
+}
+
+.table-striped > tbody > tr:nth-child(odd) > td {
+  background-color: #f9f9f9;
+}
+
+/* ---- The button ------------------------------------------------------ */
+
+.btn {
+  display: inline-block;
+  padding: 9px 12px 10px;
+  margin-bottom: 0;
+  border: none;
+  border-radius: 6px;
+  background: #bdc3c7;
+  color: #ffffff;
+  font-size: 14.994px;
+  font-weight: 500;
+  line-height: 22px;
+  text-align: center;
+  text-decoration: none;
+  text-shadow: none;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 0px 4px 2px;
+  transition: 0.25s;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: #cacfd2;
+  color: #ffffff;
+  outline: none;
+  text-decoration: none;
+}
+
+.btn.btn-primary {
+  background-color: #1abc9c;
+}
+
+.btn.btn-primary:hover,
+.btn.btn-primary:focus {
+  background-color: #48c9b0;
+}
+
+/* ---- The sliders ----------------------------------------------------- */
+
+.ui-slider {
+  position: relative;
+  height: 12px;
+  margin-bottom: 20px;
+  border-radius: 32px;
+  background: #ebedef;
+}
+
+.ui-slider-handle {
+  position: absolute;
+  top: -3px;
+  z-index: 2;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  border-radius: 50%;
+  background-color: #16a085;
+  cursor: pointer;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 0px 4px 2px;
+  transition: background 0.25s;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+/* (The theme's own rule: a handle at 100% is drawn six pixels further in.) */
+.ui-slider-handle[style*='100'] {
+  margin-left: -15px;
+}
+
+.ui-slider-handle:hover,
+.ui-slider-handle:focus {
+  background-color: #48c9b0;
+  outline: none;
+}
+
+.ui-slider-range {
+  position: absolute;
+  z-index: 1;
+  display: block;
+  height: 100%;
+  border-radius: 30px 0 0 30px;
+  background-color: #1abc9c;
+}
+
+/* ---- The original's own stylesheet (simp-style.css) -------------------- */
+
+.column-label {
+  text-anchor: middle;
+  fill: #2C3E50;
+  font-size: 1em;
+}
+
+.row-label {
+  text-anchor: middle;
+  fill: #2C3E50;
+  font-size: 1em;
+}
+
+.node {
+  display: block;
+}
+
+.foci {
+  display: none;
+  stroke: yellow;
+  stroke-width: 10px;
+}
+
+.y-axis-force.tick.major {
+  text-anchor: end;
+}
+
+.donut-chart {
+  text-anchor: middle;
+  font-size: 20px;
+}
+
+/* the little line charts */
+.y-axis path,
+.y-axis line,
+.x-axis path,
+.x-axis line {
+  fill: none;
+  stroke: #2C3E50;
+  shape-rendering: crispEdges;
+  stroke-width: 1px;
+}
+
+.arc path {
+  stroke: #fff;
+}
+
+.y-axis-force path,
+.x-axis-force path {
+  fill: none;
+  stroke: #2C3E50;
+}
+
+.x-axis-force .domain,
+.y-axis-force .domain {
+  stroke: none;
+}
+
+.force-directed-container {
+  position: relative;
+  text-align: center;
+}
+
+.force-directed-container .combine-button {
+  position: absolute;
+  left: 25px;
+  bottom: 15px;
+}
+
+div.custom-tooltip {
+  position: absolute;
+  pointer-events: none;
+  text-align: center;
+  background: #2C3E50;
+  border-radius: 6px;
+  padding: 10px;
+  color: white;
+}
+
+text.year-ratio,
+text.combined-ratio {
+  text-anchor: end;
+}
+
+.ui-slider.female .ui-slider-range,
+.ui-slider.female .ui-slider-handle {
+  background-color: #1abc9c;
+}
+
+.ui-slider.male .ui-slider-range,
+.ui-slider.male .ui-slider-handle {
+  background-color: #9b59b6;
+}
+
+.slider-label {
+  position: absolute;
+  width: 60px;
+  bottom: -4px;
+  left: 18px;
+  text-align: center;
+  margin: 0 auto;
+  padding: 5px;
+  background-color: inherit;
+  border-radius: 6px;
+  text-decoration: none;
+  color: white;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 0px 4px 2px;
+}
+
+text {
+  fill: #2C3E50;
+}
+
+#declaration {
+  position: relative;
+  top: -50px;
+}
+
+/* ---- Not in the original ----------------------------------------------- */
+
+/* The container HATS draws the departments view into: no box of its own,
+   so the drawing sits in the column exactly as the original's does. */
+#departments {
+  display: contents;
+}
+
+/* The credit, where the original had its Twitter button. The box is the
+   size the button was (66 by 20, floated right), so that the title is
+   centred beside it exactly as it was; the words hang from its right edge. */
+.tribute {
+  position: relative;
+  float: right;
+  width: 66px;
+  height: 20px;
+  margin-top: 20px;
+}
+
+.tribute-words {
+  position: absolute;
+  top: -8px;
+  right: 0;
+  width: 215px;
+  color: #7f8c8d;
+  font-size: 11px;
+  line-height: 1.35;
+  text-align: right;
+}

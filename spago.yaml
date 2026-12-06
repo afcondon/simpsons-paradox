@@ -1,0 +1,47 @@
+package:
+  name: simpsons-paradox
+  description: "A recreation of the 2013 Simpson's Paradox explainer by Lewis Lehe and Victor Powell, in Halogen and Hylograph"
+  dependencies:
+    - aff
+    - arrays
+    - effect
+    - either
+    - exceptions
+    - foldable-traversable
+    - halogen
+    - halogen-subscriptions
+    - hylograph-forces
+    - hylograph-selection
+    - hylograph-simulation
+    - hylograph-transitions
+    - integers
+    - maybe
+    - nullable
+    - ordered-collections
+    - numbers
+    - prelude
+    - random
+    - refs
+    - strings
+    - tuples
+    - web-dom
+    - web-events
+    - web-html
+    - web-uievents
+  bundle:
+    module: Simpsons.Main
+    outfile: public/bundle.js
+    platform: browser
+
+workspace:
+  packageSet:
+    registry: 80.8.0
+  extraPackages:
+    # Published releases newer than package set 80.8.0 (the same pins as
+    # purescript-hylograph-demos).
+    hylograph-layout: "0.7.0"
+    hylograph-graph: "0.3.1"
+    hylograph-selection: "0.7.0"
+    hylograph-simulation: "2.0.2"
+    hylograph-forces: "0.2.0"
+    hylograph-transitions: "0.1.1"
