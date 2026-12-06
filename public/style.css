@@ -145,10 +145,9 @@ blockquote small::before {
   content: "\2014 \00A0";
 }
 
-/* ---- The grid: a fixed 1170px page of twelve columns ------------------- */
+/* ---- The grid: twelve columns, 1170px wide on a window of 1200 or more --- */
 
 .container {
-  max-width: 1170px;
   margin-right: auto;
   margin-left: auto;
   margin-bottom: 15px;
@@ -167,36 +166,63 @@ blockquote small::before {
   clear: both;
 }
 
-.row {
-  margin-right: -15px;
-  margin-left: -15px;
-}
-
 .col-lg-2,
 .col-lg-4,
 .col-lg-6,
 .col-lg-8 {
   position: relative;
-  float: left;
   min-height: 1px;
   padding-right: 15px;
   padding-left: 15px;
 }
 
-.col-lg-2 {
-  width: 16.666666666666664%;
+/* (The original's framework narrows the page on narrower windows; its
+   steps are kept, though the page was designed for 1200 and says so in
+   its viewport.) */
+@media (min-width: 768px) {
+  .container {
+    max-width: 728px;
+  }
+
+  .row {
+    margin-right: -15px;
+    margin-left: -15px;
+  }
 }
 
-.col-lg-4 {
-  width: 33.33333333333333%;
+@media (min-width: 992px) {
+  .container {
+    max-width: 940px;
+  }
+
+  .col-lg-2,
+  .col-lg-4,
+  .col-lg-6,
+  .col-lg-8 {
+    float: left;
+  }
+
+  .col-lg-2 {
+    width: 16.666666666666664%;
+  }
+
+  .col-lg-4 {
+    width: 33.33333333333333%;
+  }
+
+  .col-lg-6 {
+    width: 50%;
+  }
+
+  .col-lg-8 {
+    width: 66.66666666666666%;
+  }
 }
 
-.col-lg-6 {
-  width: 50%;
-}
-
-.col-lg-8 {
-  width: 66.66666666666666%;
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1170px;
+  }
 }
 
 /* ---- The table ------------------------------------------------------- */

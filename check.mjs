@@ -225,8 +225,8 @@ const sampler = () => {
   requestAnimationFrame(sample);
 };
 
-// When the move is photographed, in milliseconds after the button is pressed.
-const MOVE_FRAMES = [200, 450, 600, 700, 800, 900, 1000, 1200, 1500, 1800, 2400, 4000];
+// When the move is photographed, in milliseconds after its labels begin to fade.
+const MOVE_FRAMES = [100, 350, 450, 550, 650, 750, 850, 1000, 1300, 1600, 2200, 3800];
 
 // ---------------------------------------------------------------------------
 // Driving a page
@@ -401,10 +401,15 @@ const run = async (browser, { kind, port }) => {
   result.departments.separatedAgain = await page.evaluate(readDepartments);
   await shot('32-departments-separated-again', '.force-directed-container');
 
+  // The original looks for a press only ten times a second, so its move begins up to 100 ms after one. To
+  // photograph both pages at the same moments OF THE MOVE, the clock starts when the labels begin to fade,
+  // which is the first thing a move does (the foci set off 250 ms after that).
   const film = async (name, times) => {
     const box = await page.$eval('.force-directed-container', (element) => { const b = element.getBoundingClientRect(); return { x: b.left + scrollX, y: b.top + scrollY, width: b.width, height: b.height }; });
-    const started = Date.now();
+    const pressed = Date.now();
     await page.click('.combine-button');
+    await page.waitForFunction(() => [...document.querySelectorAll('text.year-ratio, text.combined-ratio')].some((label) => Number(label.style.opacity) < 1), { polling: 'raf', timeout: 5000 });
+    const started = Date.now();
     const taken = [];
     for (const time of times) {
       await pause(time - (Date.now() - started));
@@ -413,7 +418,7 @@ const run = async (browser, { kind, port }) => {
       taken.push(at);
     }
     await pause(8000 - (Date.now() - started));
-    return taken;
+    return { taken, fadeBegan: started - pressed };
   };
   result.filmed = {
     combine: await film('40-move-combine', MOVE_FRAMES),
@@ -561,7 +566,7 @@ try {
       expect(Math.abs(best.shift) <= 120 && best.misfit <= 12 && lively.every((ratio) => Math.abs(ratio - 1) <= 0.2) && spreads.every((ratio) => Math.abs(ratio - 1) <= 0.03) && Math.abs(stillAt(o) - stillAt(r)) <= 400,
         `${title}: at every frame of the first four seconds, the mean place of each row's accepted dots and of its rejected dots is where the original has it, to within one frame's travel and ${Math.max(0, best.misfit).toFixed(1)} px more (the recreation's trace slid ${best.shift} ms to fit); the liveliest frame moves a dot ${liveliest(o, 'men').toFixed(1)} / ${liveliest(r, 'men').toFixed(1)} px (men, o / r); the last frame with any dot moving more than 0.01 px is at ${stillAt(o)} / ${stillAt(r)} ms; ${o.length} / ${r.length} frames sampled`);
     }
-    note(`frames of the move were photographed at ${MOVE_FRAMES.join(', ')} ms after the press; actually taken at ${original.filmed.combine.join(', ')} (original, combine) and ${recreation.filmed.combine.join(', ')} (recreation, combine)`);
+    note(`the move was photographed ${MOVE_FRAMES.join(', ')} ms after its labels began to fade (screenshots/40-move-combine-*, 41-move-separate-*). The fade began ${original.filmed.combine.fadeBegan} / ${recreation.filmed.combine.fadeBegan} ms after the press (combine) and ${original.filmed.separate.fadeBegan} / ${recreation.filmed.separate.fadeBegan} ms (separate), original / recreation; the frames were actually taken at ${original.filmed.combine.taken.join(', ')} (original, combine) and ${recreation.filmed.combine.taken.join(', ')} (recreation, combine)`);
   }
 
   console.log('\n-- The tooltips and what the mouse does');

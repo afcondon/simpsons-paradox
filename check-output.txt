@@ -1,0 +1,206 @@
+spago bundle
+Reading Spago workspace configuration...
+
+✓ Selecting package to build: simpsons-paradox
+
+Downloading dependencies...
+Building...
+           Src   Lib   All
+Warnings     0     0     0
+Errors       0     0     0
+
+✓ Build succeeded.
+
+Bundling...
+
+  public/bundle.js  647.6kb
+
+⚡ Done in 64ms
+
+✓ Bundle succeeded.
+
+node check.mjs
+
+-- The words and the fixed drawings
+ok   the words are the original's, all 4799 characters of them (the recreation's credit and the original's Tweet button set aside)
+ok   the same 21 links to the same addresses
+ok   headline: the same texts, ticks, lines, circles and bands
+ok   scatter: the same texts, ticks, lines, circles and bands
+ok   departments: the same texts, ticks, lines, circles and bands
+
+-- Where everything is on the page (at load, 1280 wide)
+ok   the same 98 blocks (headings, paragraphs, list items, cells, drawings, sliders)
+ok   every block is where the original has it, to within a pixel (the furthest is 0.00 px off)
+
+-- The numbers, at every slider position tried
+ok   default: sliders women 59.596%, men 39.3939%; "Simpson's paradox? no"; cells 1,076 1,101 672 877 1,615 734 413 195 2,691 1,835 1,085 1,072; donuts 38%/62% 20%/80% 74%/26% 74%/27% 60%/40% 42%/58%
+ok   women 1 (Home), men 40: sliders women 0%, men 39.3939%; "Simpson's paradox? yes"; cells 1,076 18 672 15 1,615 1,817 413 481 2,691 1,835 1,085 496; donuts 38%/62% 20%/80% 74%/26% 74%/27% 60%/40% 73%/27%
+ok   women 100 (End), men 40: sliders women 100%, men 39.3939%; "Simpson's paradox? no"; cells 1,076 1,835 672 1,462 1,615 0 413 0 2,691 1,835 1,085 1,462; donuts 38%/62% 20%/80% 74%/26% 74%/27% 60%/40% 20%/80%
+ok   women 60 (two PageDowns from 100), men 40: sliders women 59.596%, men 39.3939%; "Simpson's paradox? no"; cells 1,076 1,101 672 877 1,615 734 413 195 2,691 1,835 1,085 1,072; donuts 38%/62% 20%/80% 74%/26% 74%/27% 60%/40% 42%/58%
+ok   women 60, men 1 (Home): sliders women 59.596%, men 0%; "Simpson's paradox? no"; cells 27 1,101 17 877 2,664 734 682 195 2,691 1,835 699 1,072; donuts 38%/62% 20%/80% 74%/26% 74%/27% 74%/26% 42%/58%
+ok   women 60, men 100 (End): sliders women 59.596%, men 100%; "Simpson's paradox? yes"; cells 2,691 1,101 1,679 877 0 734 0 195 2,691 1,835 1,679 1,072; donuts 38%/62% 20%/80% 74%/26% 74%/27% 38%/62% 42%/58%
+ok   women 1, men 100: the paradox: sliders women 0%, men 100%; "Simpson's paradox? yes"; cells 2,691 18 1,679 15 0 1,817 0 481 2,691 1,835 1,679 496; donuts 38%/62% 20%/80% 74%/26% 74%/27% 38%/62% 73%/27%
+ok   women 1, men 93 (seven ArrowLefts): sliders women 0%, men 92.9293%; "Simpson's paradox? yes"; cells 2,503 18 1,562 15 188 1,817 48 481 2,691 1,835 1,610 496; donuts 38%/62% 20%/80% 74%/26% 74%/27% 40%/60% 73%/27%
+ok   women 3 (three Ups, one Down), men 93: sliders women 2.0202%, men 92.9293%; "Simpson's paradox? yes"; cells 2,503 55 1,562 44 188 1,780 48 472 2,691 1,835 1,610 516; donuts 38%/62% 20%/80% 74%/26% 74%/27% 40%/60% 72%/28%
+ok   women 23 (PageUp), men 73 (PageDown): sliders women 22.2222%, men 72.7273%; "Simpson's paradox? yes"; cells 1,964 422 1,226 336 727 1,413 186 374 2,691 1,835 1,412 711; donuts 38%/62% 20%/80% 74%/26% 74%/27% 48%/52% 61%/39%
+ok   track clicked 0.031 along for women, 0.969 for men: sliders women 3.0303%, men 72.7273%; "Simpson's paradox? yes"; cells 1,964 73 1,226 58 727 1,762 186 467 2,691 1,835 1,412 525; donuts 38%/62% 20%/80% 74%/26% 74%/27% 48%/52% 71%/29%
+ok   track clicked 0.25 along for women, 0.75 for men: sliders women 3.0303%, men 72.7273%; "Simpson's paradox? yes"; cells 1,964 73 1,226 58 727 1,762 186 467 2,691 1,835 1,412 525; donuts 38%/62% 20%/80% 74%/26% 74%/27% 48%/52% 71%/29%
+ok   track clicked 0.5 along for women, 0.5 for men: sliders women 49.4949%, men 49.4949%; "Simpson's paradox? no"; cells 1,346 918 840 731 1,346 918 344 243 2,691 1,835 1,184 974; donuts 38%/62% 20%/80% 74%/26% 74%/27% 56%/44% 47%/53%
+ok   track clicked 0.777 along for women, 0.22299999999999998 for men: sliders women 49.4949%, men 22.2222%; "Simpson's paradox? no"; cells 619 918 386 731 2,072 918 530 243 2,691 1,835 917 974; donuts 38%/62% 20%/80% 74%/26% 74%/27% 66%/34% 47%/53%
+ok   track clicked 0.999 along for women, 0.0010000000000000009 for men: sliders women 100%, men 0%; "Simpson's paradox? no"; cells 27 1,835 17 1,462 2,664 0 682 0 2,691 1,835 699 1,462; donuts 38%/62% 20%/80% 74%/26% 74%/27% 74%/26% 20%/80%
+ok   women dragged 60 px right: sliders women 100%, men 0%; "Simpson's paradox? no"; cells 27 1,835 17 1,462 2,664 0 682 0 2,691 1,835 699 1,462; donuts 38%/62% 20%/80% 74%/26% 74%/27% 74%/26% 20%/80%
+ok   women dragged off the left end: sliders women 0%, men 0%; "Simpson's paradox? no"; cells 27 18 17 15 2,664 1,817 682 481 2,691 1,835 699 496; donuts 38%/62% 20%/80% 74%/26% 74%/27% 74%/26% 73%/27%
+ok   back to women 60, men 40: sliders women 59.596%, men 39.3939%; "Simpson's paradox? no"; cells 1,076 1,101 672 877 1,615 734 413 195 2,691 1,835 1,085 1,072; donuts 38%/62% 20%/80% 74%/26% 74%/27% 60%/40% 42%/58%
+
+-- The departments view
+ok   separated, at load: the same dots in every cell (how many, how many accepted, how many of each colour, what size)
+ok   separated, at load: every focus is where the original's is
+ok   separated, at load: the same labels, the same ones bold: *82%* *67%* 34% *34%* 23% 6% 62% 63% *36%* 33% *26%* *7%*
+ok   separated, at load: the button says "combine"
+ok   separated, at load: each cell's dots are centred where the original's are (the furthest apart: 0.6 px) and spread as far
+     spread, original / recreation, px: women-a 13.5/12.9  women-b 6.3/6.3  women-c 26.3/26.9  women-d 22.7/22.2  women-e 23.0/23.3  women-f 25.0/24.9  men-a 32.3/32.3  men-b 27.6/27.8  men-c 21.4/21.8  men-d 23.7/23.7  men-e 16.9/16.8  men-f 22.6/22.7
+ok   separated, at load: each label is within 8 px of the original's (the furthest: 1.0 px)
+ok   combined: the same dots in every cell (how many, how many accepted, how many of each colour, what size)
+ok   combined: every focus is where the original's is
+ok   combined: the same labels, the same ones bold: 30% *46%*
+ok   combined: the button says "separate"
+ok   combined, women: one disc of 184 dots, centred 0.0 px from the original's, spread 46.3 / 46.3 px (original / recreation), accepted to the left of rejected by 41.6 / 41.5 px
+ok   combined, men: one disc of 259 dots, centred 0.0 px from the original's, spread 55.2 / 55.1 px (original / recreation), accepted to the left of rejected by 48.6 / 48.5 px
+ok   combined: each label is within 10 px of the original's (the furthest: 1.0 px)
+ok   separated again: the same dots in every cell (how many, how many accepted, how many of each colour, what size)
+ok   separated again: every focus is where the original's is
+ok   separated again: the same labels, the same ones bold: *82%* *67%* 34% *34%* 23% 6% 62% 63% *36%* 33% *26%* *7%*
+ok   separated again: the button says "combine"
+ok   separated again: each cell's dots are centred where the original's are (the furthest apart: 0.5 px) and spread as far
+     spread, original / recreation, px: women-a 13.0/13.2  women-b 6.4/6.4  women-c 26.6/26.9  women-d 22.3/22.3  women-e 22.9/22.5  women-f 25.0/25.2  men-a 32.2/32.6  men-b 27.6/28.1  men-c 21.4/21.8  men-d 23.1/23.8  men-e 16.7/16.4  men-f 22.6/22.7
+ok   separated again: each label is within 8 px of the original's (the furthest: 0.7 px)
+ok   the button changes its word the moment it is pressed, in both
+ok   a combine takes as long from the press to the combined labels: 2400 ms / 2361 ms (original / recreation)
+ok   a separation takes as long from the press to the twelve labels: 2315 ms / 2367 ms
+
+-- The move, in motion (every frame sampled; o original, r recreation)
+     the page opens: the dots fly in from the two edges
+       ms | men: accepted x  o / r | rejected x  o / r | spread  o / r | px moved a frame  o / r | women: accepted x  o / r | spread  o / r
+        0 |             0.0    0.0 |     770.0  770.0 |  401.0  401.3 |          0.00   0.00 |               0.0    0.0 |  371.8  369.6
+       33 |            65.3   33.5 |     594.3  679.8 |  279.8  337.1 |         61.59  70.37 |             108.0   55.2 |  256.0  309.3
+       67 |            88.4   78.0 |     532.4  560.2 |  242.6  259.5 |         48.17  53.98 |             146.7  129.3 |  219.0  234.4
+      100 |           120.1  113.6 |     447.1  464.8 |  200.6  208.6 |         28.72  32.66 |             200.7  189.4 |  174.7  182.6
+      150 |           146.0  143.0 |     377.9  386.1 |  179.6  181.4 |         13.32  15.17 |             245.1  239.7 |  149.9  152.0
+      200 |           160.0  158.2 |     343.6  347.8 |  175.6  175.9 |          7.27   7.95 |             268.6  265.3 |  143.9  144.3
+      300 |           167.5  167.5 |     320.8  321.5 |  176.1  175.8 |          1.19   1.38 |             283.6  283.1 |  143.4  143.3
+      500 |           167.0  167.1 |     316.0  315.9 |  176.8  176.6 |          0.10   0.11 |             285.1  285.0 |  144.4  144.4
+     1000 |           167.4  167.5 |     315.2  315.0 |  176.8  176.6 |          0.04   0.04 |             286.0  285.9 |  144.6  144.6
+     2000 |           168.2  168.3 |     314.6  314.4 |  176.7  176.4 |          0.02   0.02 |             287.3  287.3 |  144.6  144.6
+     5000 |           169.0  169.1 |     314.0  313.8 |  176.5  176.3 |          0.00   0.00 |             288.4  288.4 |  144.5  144.5
+ok   the page opens: the dots fly in from the two edges: at every frame of the first four seconds, the mean place of each row's accepted dots and of its rejected dots is where the original has it, to within one frame's travel and 3.7 px more (the recreation's trace slid -4 ms to fit); the liveliest frame moves a dot 75.7 / 75.5 px (men, o / r); the last frame with any dot moving more than 0.01 px is at 2813 / 3054 ms; 436 / 424 frames sampled
+     combine pressed
+       ms | men: accepted x  o / r | rejected x  o / r | spread  o / r | px moved a frame  o / r | women: accepted x  o / r | spread  o / r
+      200 |           169.0  169.1 |     314.0  313.8 |  176.5  176.3 |          0.00   0.00 |             288.4  288.4 |  144.5  144.5
+      400 |           168.8  169.1 |     314.1  313.8 |  176.4  176.3 |          0.31   0.00 |             288.3  288.4 |  144.3  144.5
+      500 |           171.8  170.4 |     318.8  317.2 |  175.5  175.8 |          1.89   1.29 |             291.7  290.1 |  143.1  143.8
+      600 |           214.8  203.1 |     357.3  346.5 |  160.0  164.0 |         11.48   9.40 |             328.7  318.5 |  129.0  132.9
+      700 |           347.1  321.4 |     473.7  451.1 |  115.0  123.2 |         24.77  24.37 |             425.8  407.5 |   92.6   99.2
+      800 |           469.2  454.3 |     595.2  579.5 |   80.0   83.3 |         15.79  17.76 |             502.4  493.4 |   68.1   70.4
+      900 |           527.2  520.0 |     655.5  648.1 |   71.5   72.3 |          7.62   7.17 |             537.2  532.4 |   62.4   63.5
+     1000 |           547.9  546.2 |     675.8  674.2 |   71.0   71.1 |          1.70   2.19 |             550.3  549.0 |   62.0   62.0
+     1200 |           559.0  558.4 |     681.6  681.5 |   68.6   68.8 |          0.58   0.56 |             559.5  558.8 |   59.9   60.2
+     1400 |           582.8  581.4 |     683.6  683.5 |   59.1   59.6 |          1.50   1.47 |             583.0  581.4 |   51.0   51.6
+     1600 |           619.2  618.2 |     688.3  688.1 |   46.9   47.2 |          1.35   1.39 |             618.2  617.1 |   39.7   40.0
+     1800 |           636.2  635.8 |     692.1  692.0 |   43.2   43.3 |          0.48   0.51 |             633.7  633.4 |   36.4   36.5
+     2000 |           640.4  640.3 |     693.3  693.3 |   42.5   42.6 |          0.11   0.11 |             637.4  637.3 |   35.8   35.9
+     2500 |           642.0  642.0 |     693.2  693.3 |   41.8   41.9 |          0.04   0.04 |             638.9  638.9 |   35.3   35.3
+     3000 |           642.5  642.5 |     693.0  693.0 |   41.4   41.4 |          0.02   0.02 |             639.5  639.5 |   34.9   34.9
+     5000 |           643.5  643.5 |     692.4  692.3 |   40.4   40.4 |          0.01   0.01 |             640.5  640.6 |   34.1   34.1
+     7500 |           643.7  643.7 |     692.3  692.2 |   40.2   40.3 |          0.00   0.00 |             640.7  640.7 |   34.0   34.0
+ok   combine pressed: at every frame of the first four seconds, the mean place of each row's accepted dots and of its rejected dots is where the original has it, to within one frame's travel and 3.7 px more (the recreation's trace slid -54 ms to fit); the liveliest frame moves a dot 24.8 / 24.7 px (men, o / r); the last frame with any dot moving more than 0.01 px is at 4181 / 4231 ms; 480 / 480 frames sampled
+     separate pressed
+       ms | men: accepted x  o / r | rejected x  o / r | spread  o / r | px moved a frame  o / r | women: accepted x  o / r | spread  o / r
+      200 |           643.7  643.7 |     692.3  692.2 |   40.2   40.3 |          0.00   0.00 |             640.7  640.7 |   34.0   34.0
+      400 |           639.4  639.1 |     696.0  695.9 |   45.6   45.6 |          0.42   0.47 |             634.9  634.7 |   38.7   38.8
+      500 |           627.6  625.2 |     694.8  694.5 |   48.5   49.1 |          1.99   2.25 |             622.9  620.8 |   41.5   42.0
+      600 |           580.3  574.8 |     689.9  689.4 |   63.9   66.0 |          5.78   5.92 |             576.4  571.6 |   56.0   57.7
+      700 |           516.0  511.6 |     683.9  683.5 |   89.6   91.5 |          4.68   4.45 |             514.7  510.9 |   79.6   81.1
+      800 |           480.5  478.6 |     680.3  680.1 |  104.5  105.3 |          2.01   1.82 |             480.4  478.8 |   93.4   94.1
+      900 |           465.7  464.3 |     677.7  676.6 |  110.5  110.7 |          1.21   1.49 |             465.8  464.8 |   99.3   99.5
+     1000 |           445.1  438.3 |     656.0  647.5 |  111.3  111.2 |          6.46   8.11 |             452.4  448.6 |   99.5   99.1
+     1200 |           263.6  251.7 |     432.7  415.4 |  143.2  147.1 |         17.63  16.08 |             346.6  340.1 |  116.1  119.1
+     1400 |           180.4  178.4 |     328.0  325.9 |  173.1  173.5 |          2.48   2.09 |             295.7  294.2 |  140.0  140.6
+     1600 |           168.9  168.7 |     317.2  316.8 |  176.4  176.2 |          0.31   0.27 |             286.9  286.7 |  143.8  143.9
+     1800 |           167.6  167.6 |     315.6  315.4 |  176.7  176.5 |          0.06   0.05 |             285.8  285.8 |  144.4  144.4
+     2000 |           167.5  167.6 |     315.2  315.0 |  176.7  176.5 |          0.03   0.03 |             285.8  285.9 |  144.5  144.5
+     2500 |           167.9  167.9 |     314.8  314.7 |  176.7  176.5 |          0.02   0.02 |             286.4  286.5 |  144.5  144.5
+     3000 |           168.2  168.2 |     314.6  314.4 |  176.6  176.4 |          0.01   0.01 |             286.8  287.0 |  144.5  144.5
+     5000 |           168.8  168.8 |     314.1  314.0 |  176.5  176.3 |          0.00   0.00 |             287.7  287.8 |  144.4  144.4
+     7500 |           168.9  168.9 |     314.1  314.0 |  176.5  176.3 |          0.00   0.00 |             287.9  287.9 |  144.4  144.4
+ok   separate pressed: at every frame of the first four seconds, the mean place of each row's accepted dots and of its rejected dots is where the original has it, to within one frame's travel and 0.6 px more (the recreation's trace slid 54 ms to fit); the liveliest frame moves a dot 21.8 / 21.8 px (men, o / r); the last frame with any dot moving more than 0.01 px is at 3530 / 3775 ms; 480 / 480 frames sampled
+     the move was photographed 100, 350, 450, 550, 650, 750, 850, 1000, 1300, 1600, 2200, 3800 ms after its labels began to fade (screenshots/40-move-combine-*, 41-move-separate-*). The fade began 54 / 69 ms after the press (combine) and 126 / 118 ms (separate), original / recreation; the frames were actually taken at 103, 353, 452, 553, 652, 751, 852, 1001, 1303, 1602, 2202, 3802 (original, combine) and 102, 352, 461, 557, 652, 752, 859, 1002, 1302, 1602, 2200, 3800 (recreation, combine)
+
+-- The tooltips and what the mouse does
+ok   a slice of the head donuts (men, rejected): "rejected | 56%", 10 px right of the mouse and 70 px above it, opacity 0.9, 114 by 52 px
+ok   a slice of the head donuts (women, accepted): "accepted | 35%", 10 px right of the mouse and 70 px above it, opacity 0.9, 118 by 52 px
+ok   a point of the scatter plot (2, 7): "( 2 , 7 )", 10 px right of the mouse and 70 px above it, opacity 0.9, 66 by 52 px
+ok   a point of the scatter plot (11, 4): "( 11 , 4 )", 10 px right of the mouse and 70 px above it, opacity 0.9, 73 by 52 px
+ok   an accepted dot (women, C): "Accepted? | Yes | Department: | C | Gender: | Women", 10 px right of the mouse and 110 px above it, opacity 0.9, 158 by 101 px, the dot grown to radius 6
+ok   a rejected dot (men, F): "Accepted? | No | Department: | F | Gender: | Men", 10 px right of the mouse and 110 px above it, opacity 0.9, 139 by 101 px, the dot grown to radius 6
+ok   with the mouse gone: tooltip opacity 0, the dot back to radius 2.2257336343115126
+ok   a slice under the mouse is outlined #ffffff 10px
+ok   a point under the mouse is outlined white 2px, and once left #2c3e50 1px (the original never puts the white back)
+
+-- The screenshots, pixel by pixel (for the eye: see REPORT.md for what each difference is)
+     01-page-on-load: 95723 of 10675780 pixels differ (0.897%), all within x 663..2449, y 29..2040 (device pixels)
+     02-headline-donuts: 0 of 339384 pixels differ (0.000%)
+     03-scatter-plot: 0 of 458944 pixels differ (0.000%)
+     04-departments-separated: 41305 of 1522752 pixels differ (2.713%), all within x 147..1320, y 247..700 (device pixels)
+     05-illustration-chart-and-sliders: 0 of 691200 pixels differ (0.000%)
+     06-table: 0 of 1473664 pixels differ (0.000%)
+     07-opening-words: 0 of 1175040 pixels differ (0.000%)
+     08-closing-words: 0 of 1865376 pixels differ (0.000%)
+     09-title: 54394 of 1008600 pixels differ (5.393%), all within x 613..2399, y 29..173 (device pixels)
+     10-sliders-default: 1 of 2369664 pixels differ (0.000%), all within x 285..285, y 343..343 (device pixels)
+     11-women-slider-minimum: 0 of 2369664 pixels differ (0.000%)
+     12-women-slider-maximum: 0 of 2369664 pixels differ (0.000%)
+     13-men-slider-minimum: 0 of 2369664 pixels differ (0.000%)
+     14-men-slider-maximum: 0 of 2369664 pixels differ (0.000%)
+     15-paradox: 0 of 2369664 pixels differ (0.000%)
+     20-tooltip-donut-slice: 0 of 416000 pixels differ (0.000%)
+     21-tooltip-scatter-point: 0 of 416000 pixels differ (0.000%)
+     22-scatter-plot-after-hovering: 0 of 458944 pixels differ (0.000%)
+     23-tooltip-applicant: 18594 of 416000 pixels differ (4.470%), all within x 76..799, y 0..338 (device pixels)
+     31-departments-combined: 39960 of 1522752 pixels differ (2.624%), all within x 1321..1567, y 216..744 (device pixels)
+     32-departments-separated-again: 41404 of 1522752 pixels differ (2.719%), all within x 146..1316, y 246..700 (device pixels)
+     40-move-combine-0100ms: 39784 of 1401600 pixels differ (2.838%), all within x 124..1292, y 223..676 (device pixels)
+     40-move-combine-0350ms: 46778 of 1401600 pixels differ (3.337%), all within x 177..1301, y 225..679 (device pixels)
+     40-move-combine-0450ms: 47255 of 1401600 pixels differ (3.372%), all within x 394..1347, y 225..677 (device pixels)
+     40-move-combine-0550ms: 54247 of 1401600 pixels differ (3.870%), all within x 706..1428, y 219..680 (device pixels)
+     40-move-combine-0650ms: 49660 of 1401600 pixels differ (3.543%), all within x 936..1488, y 219..682 (device pixels)
+     40-move-combine-0750ms: 42652 of 1401600 pixels differ (3.043%), all within x 1090..1524, y 204..696 (device pixels)
+     40-move-combine-0850ms: 41929 of 1401600 pixels differ (2.992%), all within x 1112..1537, y 199..703 (device pixels)
+     40-move-combine-1000ms: 40562 of 1401600 pixels differ (2.894%), all within x 1131..1541, y 198..705 (device pixels)
+     40-move-combine-1300ms: 41268 of 1401600 pixels differ (2.944%), all within x 1222..1544, y 197..709 (device pixels)
+     40-move-combine-1600ms: 40299 of 1401600 pixels differ (2.875%), all within x 1296..1550, y 190..720 (device pixels)
+     40-move-combine-2200ms: 40194 of 1401600 pixels differ (2.868%), all within x 1309..1550, y 190..724 (device pixels)
+     40-move-combine-3800ms: 39078 of 1401600 pixels differ (2.788%), all within x 1296..1545, y 192..720 (device pixels)
+     41-move-separate-0100ms: 38285 of 1401600 pixels differ (2.732%), all within x 1316..1543, y 193..720 (device pixels)
+     41-move-separate-0350ms: 46552 of 1401600 pixels differ (3.321%), all within x 1278..1564, y 185..743 (device pixels)
+     41-move-separate-0450ms: 48795 of 1401600 pixels differ (3.481%), all within x 1192..1561, y 189..739 (device pixels)
+     41-move-separate-0550ms: 47503 of 1401600 pixels differ (3.389%), all within x 1057..1551, y 196..716 (device pixels)
+     41-move-separate-0650ms: 45107 of 1401600 pixels differ (3.218%), all within x 976..1544, y 199..703 (device pixels)
+     41-move-separate-0750ms: 46840 of 1401600 pixels differ (3.342%), all within x 939..1543, y 199..703 (device pixels)
+     41-move-separate-0850ms: 48852 of 1401600 pixels differ (3.485%), all within x 894..1538, y 201..700 (device pixels)
+     41-move-separate-1000ms: 55384 of 1401600 pixels differ (3.951%), all within x 568..1456, y 222..679 (device pixels)
+     41-move-separate-1300ms: 42451 of 1401600 pixels differ (3.029%), all within x 166..1301, y 230..676 (device pixels)
+     41-move-separate-1600ms: 40927 of 1401600 pixels differ (2.920%), all within x 143..1292, y 228..678 (device pixels)
+     41-move-separate-2200ms: 39490 of 1401600 pixels differ (2.817%), all within x 143..1290, y 229..677 (device pixels)
+     41-move-separate-3800ms: 41145 of 1401600 pixels differ (2.936%), all within x 122..1288, y 222..676 (device pixels)
+ok   the scatter plot's eight outlines after two points have been visited: white 1, #2c3e50 1, white 1, white 1, white 1, white 1, white 1, #2c3e50 1
+
+-- The recreation itself
+ok   no console errors or warnings
+     (the original reported: error: Failed to load resource: net::ERR_FAILED | error: Failed to load resource: the server responded with a status of 404 (Not Found))
+ok   none of d3, angular, jQuery, $ or _ is defined in the page (the original defines d3, angular, jQuery, $, _)
+ok   one script (bundle.js) and its own stylesheets (lato.css, style.css)
+ok   public/bundle.js has nothing of D3, Angular, jQuery, Bootstrap, Flat UI or Underscore in it
+ok   public/index.html has nothing of D3, Angular, jQuery, Bootstrap, Flat UI or Underscore in it
+ok   public/style.css has nothing of D3, Angular, jQuery, Bootstrap, Flat UI or Underscore in it
+
+all checks passed
