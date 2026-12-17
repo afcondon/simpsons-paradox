@@ -696,10 +696,10 @@
     },
     "extra_packages": {
       "hylograph-forces": "0.2.0",
-      "hylograph-graph": "0.3.1",
+      "hylograph-graph": "0.3.2",
       "hylograph-layout": "0.7.0",
-      "hylograph-selection": "0.7.0",
-      "hylograph-simulation": "2.0.2",
+      "hylograph-selection": "0.8.0",
+      "hylograph-simulation": "2.0.3",
       "hylograph-transitions": "0.1.1"
     }
   },
@@ -1209,8 +1209,8 @@
     },
     "hylograph-graph": {
       "type": "registry",
-      "version": "0.3.1",
-      "integrity": "sha256-T0HDWtlXScHC4AHsMsM5VPIBlvdWRaY02w1wOYvcT54=",
+      "version": "0.3.2",
+      "integrity": "sha256-j8zZNmuSzYWxPlHaO7DQaqKb0ehNAQK+nDgTuGXw7p4=",
       "dependencies": [
         "arrays",
         "either",
@@ -1229,12 +1229,13 @@
     },
     "hylograph-selection": {
       "type": "registry",
-      "version": "0.7.0",
-      "integrity": "sha256-Z0iE4rxSbcAI1b9/2ztyWh5t9WBA8XbEN4kqiURas10=",
+      "version": "0.8.0",
+      "integrity": "sha256-Gqnwdr+DyQqmoGtql9ixEesrVJihWO7l+acBTAnfpMI=",
       "dependencies": [
         "arrays",
         "colors",
         "contravariant",
+        "control",
         "datetime",
         "effect",
         "either",
@@ -1266,8 +1267,8 @@
     },
     "hylograph-simulation": {
       "type": "registry",
-      "version": "2.0.2",
-      "integrity": "sha256-wGDABg5WJ2/ltXYBNACVMTBVVn4aHDGkhd0p28YxEUI=",
+      "version": "2.0.3",
+      "integrity": "sha256-kO4a1BEPVaAsbm2EJTbsZEq9wQJpPH0pzTOhW+6C7zI=",
       "dependencies": [
         "aff",
         "arrays",
