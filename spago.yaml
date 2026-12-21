@@ -35,13 +35,8 @@ package:
 
 workspace:
   packageSet:
-    registry: 80.8.0
+    registry: 87.4.0
   extraPackages:
     # Published releases newer than package set 80.8.0 (the same pins as
     # purescript-hylograph-demos).
     hylograph-layout: "0.7.0"
-    hylograph-graph: "0.3.2"
-    hylograph-selection: "0.8.0"
-    hylograph-simulation: "2.0.3"
-    hylograph-forces: "0.2.0"
-    hylograph-transitions: "0.1.1"
