@@ -334,7 +334,7 @@ view picture =
             }
         )
     , elem Group [ F.class_ "main", F.transform ("translate(30," <> show margin.top <> ")") ]
-        [ forEach "bodies" Circle bodies _.key \body ->
+        [ forEach "bodies" bodies _.key \body ->
             elem Circle
               [ F.class_ body.classes
               , F.cx body.x
@@ -344,7 +344,7 @@ view picture =
               , F.attr Hover.attributeName body.hover
               ]
               []
-        , forEach "ratios" Text picture.labels _.label.key \entry ->
+        , forEach "ratios" picture.labels _.label.key \entry ->
             elem Text
               [ F.class_ entry.label.className
               , F.x entry.label.x
