@@ -40,3 +40,5 @@ workspace:
     # Published releases newer than package set 80.8.0 (the same pins as
     # purescript-hylograph-demos).
     hylograph-layout: "0.7.0"
+    hylograph-selection: "2.0.0"
+    hylograph-simulation: "3.0.0"
