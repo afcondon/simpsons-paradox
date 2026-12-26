@@ -35,7 +35,7 @@ package:
 
 workspace:
   packageSet:
-    registry: 88.0.0
+    registry: 88.0.1
   extraPackages:
     # Published releases newer than package set 80.8.0 (the same pins as
     # purescript-hylograph-demos).
